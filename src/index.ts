@@ -20,7 +20,7 @@
 import type {
   ArchivePage, BoardInfo, BoardRef, FetchResult, Post, PostContext, PostDraft, PostResult,
   SiteContext, SitePlugin, SiteRef, ThreadDraft, ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow,
-} from 'siki-site-plugin-sdk'
+} from '@romtenma/siki-site-plugin-sdk'
 
 export const HOST = 'jbbs.shitaraba.net'
 const HOSTS = new Set([HOST, 'jbbs.shitaraba.com', 'jbbs.livedoor.jp'])
